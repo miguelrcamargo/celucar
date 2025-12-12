@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Méqui Links</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- Configurações Gerais --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #DA291C; /* Vermelho McDonald's */
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        /* --- Perfil --- */
+        .profile {
+            margin-bottom: 30px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #FFC72C;
+            margin-bottom: 15px;
+            background-color: white;
+            padding: 5px;
+        }
+
+        .username {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #FFC72C;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .bio {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        /* --- Botões --- */
+        .link-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        /* Estilo base para todos os botões (clicáveis ou não) */
+        .link-btn {
+            background-color: #FFC72C;
+            color: #DA291C;
+            padding: 18px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            width: 100%;
+        }
+
+        /* Estilo específico para LINKS QUE FUNCIONAM (apenas o WhatsApp) */
+        a.link-btn {
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        a.link-btn:hover {
+            transform: scale(1.03);
+            background-color: #ffffff;
+            color: #DA291C;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        /* Estilo para BOTÕES APENAS VISUAIS (Não clicáveis) */
+        div.link-btn {
+            cursor: default; /* Mostra a seta do mouse normal, não a mãozinha */
+            opacity: 0.9;    /* Levemente mais opaco para indicar que é só visual */
+        }
+
+        /* Ícone dentro do botão */
+        .link-btn i {
+            position: absolute;
+            left: 25px;
+            font-size: 1.2rem;
+        }
+
+        /* --- Rodapé --- */
+        footer {
+            margin-top: 50px; /* Aumentei a margem já que os ícones saíram */
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="profile">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/McDonald%27s_Golden_Arches.svg" alt="Logo McDonald's" class="avatar">
+            
+            <h1 class="username">McDonalds</h1>
+            <p class="bio">Amo muito tudo isso! 🍔🍟<br>Fale com a gente no Zap.</p>
+        </div>
+
+        <div class="link-list">
+            
+            <div class="link-btn">
+                <i class="fa-solid fa-burger"></i>
+                Cardápio do Dia
+            </div>
+
+            <div class="link-btn">
+                <i class="fa-solid fa-ticket"></i>
+                Promoções
+            </div>
+
+            <div class="link-btn">
+                <i class="fa-solid fa-clock"></i>
+                Horário de Funcionamento
+            </div>
+
+            <a href="https://wa.me/5511999999999?text=Olá!%20Vim%20pelo%20Linktree" target="_blank" class="link-btn">
+                <i class="fa-brands fa-whatsapp"></i>
+                Chamar no WhatsApp
+            </a>
+
+        </div>
+
+
+</body>
+</html>
